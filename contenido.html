@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Personajes</title>
+
+    <link rel="stylesheet"
+          href="ccs/estilos.css">
+
+</head>
+
+<body>
+
+    <header class="topbar">
+
+        <h1>
+            PERSONAJES RÁPIDOS Y FURIOSOS
+        </h1>
+
+    </header>
+
+
+
+    <section class="formulario">
+
+        <input type="text"
+               id="nombre"
+               placeholder="Nombre del personaje">
+
+        <input type="number"
+               id="edad"
+               placeholder="Edad">
+
+        <input type="number"
+               id="altura"
+               placeholder="Altura">
+
+        <input type="text"
+               id="descripcion"
+               placeholder="Descripción">
+
+        <input type="text"
+               id="imagen"
+               placeholder="URL Imagen">
+
+        <input type="text"
+               id="habilidades"
+               placeholder="Habilidades separadas por coma">
+
+        <label>
+
+            ¿Es Villano?
+
+            <input type="checkbox"
+                   id="villano">
+
+        </label>
+
+        <button onclick="agregarPersonaje()">
+
+            Agregar Personaje
+
+        </button>
+
+    </section>
+
+
+
+    <section class="orden">
+
+        <button onclick="ordenarNombre()">
+
+            Ordenar por Nombre
+
+        </button>
+
+        <button onclick="ordenarEdad()">
+
+            Ordenar por Edad
+
+        </button>
+
+    </section>
+
+
+
+    <section id="contenedorTarjetas"
+             class="tarjetas">
+
+    </section>
+
+
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
